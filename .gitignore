@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Data / outputs
+*.dat
+*.csv
+*.h5
+*.npy
+
+# Plots
+*.png
+*.pdf
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Build / temp
+*.log
