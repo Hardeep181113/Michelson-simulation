@@ -10,7 +10,6 @@ __pycache__/
 
 # Plots
 *.png
-*.pdf
 
 # OS / editor
 .DS_Store
