@@ -2,6 +2,10 @@
 __pycache__/
 *.pyc
 
+# Virtual Environment
+venv/
+.venv/
+
 # Data / outputs
 *.dat
 *.csv
