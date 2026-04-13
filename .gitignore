@@ -21,3 +21,6 @@ venv/
 
 # Build / temp
 *.log
+
+#venv
+venv/
