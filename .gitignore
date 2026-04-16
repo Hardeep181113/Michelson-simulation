@@ -6,6 +6,9 @@ __pycache__/
 venv/
 .venv/
 
+# Cluade Code Skip
+CLAUDE.md
+
 # Data / outputs
 *.dat
 *.csv
